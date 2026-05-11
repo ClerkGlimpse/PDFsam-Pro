@@ -16,7 +16,7 @@
 
 <hr>
 
-## ✨ Why Choose PDFsam Pro 7.0.81?
+## ✨ Why Choose PDFsam Pro 7.0.81?:
 
 <table>
   <tr>
